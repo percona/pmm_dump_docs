@@ -1,5 +1,6 @@
 # PMM Dump Release Notes
 
+* [*PMM Dump* 0.8.4-ga](PMM-Dump-0.8.4-ga.md)
 * [*PMM Dump* 0.8.3-ga](PMM-Dump-0.8.3-ga.md)
 * [*PMM Dump* 0.8.2-ga](PMM-Dump-0.8.2-ga.md)
 * [*PMM Dump* 0.8.1-ga](PMM-Dump-0.8.1-ga.md)
